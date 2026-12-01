@@ -86,4 +86,61 @@ export const certificates: Certificate[] = [
     },
     tags: ['British Council', 'CEFR B1', 'Score 381', 'English Proficiency'],
   },
+  {
+    id: 'excel-dashboard-beginners',
+    url: '/images/certificates/excel-dashboard-beginners.png',
+    title: {
+      en: 'Excel Dashboard for Beginners',
+      id: 'Excel Dashboard for Beginners',
+    },
+    issuer: 'Simplilearn · SkillUP',
+    date: {
+      en: 'Dec 01, 2026',
+      id: '1 Desember 2026',
+    },
+    credentialId: '11106347',
+    description: {
+      en: 'Successfully completed the online course Excel Dashboard for Beginners (Powered by Microsoft) on the Simplilearn SkillUP portal, focusing on interactive spreadsheets and visual reporting.',
+      id: 'Berhasil menyelesaikan kursus daring Excel Dashboard for Beginners (Powered by Microsoft) melalui platform Simplilearn SkillUP dengan fokus pada dashboard dan pelaporan visual.',
+    },
+    tags: ['Excel Dashboard', 'Microsoft', 'Data Visualization', 'Simplilearn'],
+  },
+  {
+    id: 'power-bi-beginners',
+    url: '/images/certificates/power-bi-beginners.png',
+    title: {
+      en: 'Power BI for Beginners',
+      id: 'Power BI for Beginners',
+    },
+    issuer: 'Simplilearn · SkillUP',
+    date: {
+      en: 'Nov 30, 2026',
+      id: '30 November 2026',
+    },
+    credentialId: '11103127',
+    description: {
+      en: 'Successfully completed the online course Power BI for Beginners (Powered by Microsoft) on the Simplilearn SkillUP portal, covering data modeling and business intelligence dashboards.',
+      id: 'Berhasil menyelesaikan kursus daring Power BI for Beginners (Powered by Microsoft) melalui platform Simplilearn SkillUP yang mencakup pemodelan data dan dashboard Business Intelligence.',
+    },
+    tags: ['Power BI', 'Business Intelligence', 'Microsoft', 'Simplilearn'],
+  },
+  {
+    id: 'intro-data-analytics',
+    url: '/images/certificates/intro-data-analytics.png',
+    title: {
+      en: 'Introduction to Data Analytics',
+      id: 'Introduction to Data Analytics',
+    },
+    issuer: 'Simplilearn · SkillUP',
+    date: {
+      en: 'Dec 01, 2026',
+      id: '1 Desember 2026',
+    },
+    credentialId: '11105332',
+    description: {
+      en: 'Successfully completed the online course Introduction to Data Analytics on Simplilearn SkillUP, covering foundational data processing, exploratory analysis, and analytical workflows.',
+      id: 'Berhasil menyelesaikan kursus daring Introduction to Data Analytics di platform Simplilearn SkillUP yang mencakup dasar pengolahan data, analisis eksploratif, dan alur kerja analitik.',
+    },
+    tags: ['Data Analytics', 'Exploratory Analysis', 'Simplilearn', 'SkillUP'],
+  },
 ]

@@ -66,8 +66,8 @@ function Gallery({ items, setIndex, setOpen, index, inspectLabel }: GalleryProps
             className={cn(
               'group relative overflow-hidden rounded-2xl border text-left transition-all duration-500 ease-out focus:outline-none focus-visible:ring-2 focus-visible:ring-accent',
               isActive
-                ? 'h-[260px] md:h-full md:flex-[3.4] border-accent/60 bg-secondary shadow-xl shadow-accent/10'
-                : 'h-[72px] md:h-full md:flex-1 border-border bg-secondary/70 hover:border-accent/40'
+                ? 'h-[260px] md:h-full md:flex-[4.8] border-accent/60 bg-secondary shadow-xl shadow-accent/10'
+                : 'h-[72px] md:h-full md:flex-1 md:min-w-0 border-border bg-secondary/70 hover:border-accent/40'
             )}
           >
             {/* Certificate Preview Image */}
@@ -107,7 +107,7 @@ function Gallery({ items, setIndex, setOpen, index, inspectLabel }: GalleryProps
                     : 'bg-black/60 text-white/85 border-white/15'
                 )}
               >
-                0{i + 1}
+                {String(i + 1).padStart(2, '0')}
               </span>
 
               {isActive && (
